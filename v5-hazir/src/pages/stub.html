@@ -1,0 +1,20 @@
+<!-- @include head -->
+</head>
+<body class="grain" data-page="{{page.key}}" data-nav="{{page.nav}}">
+<!-- @include header -->
+<main id="main">
+  {{render:pageHero}}
+  <section class="py-24 lg:py-32">
+    <div class="container-site grid gap-10 lg:grid-cols-12">
+      <div class="lg:col-span-6">
+        <p class="display h-md" data-reveal="up">{{t:pages.soon}}</p>
+        <p class="lead mt-6 max-w-lg" data-reveal="up">{{t:pages.soonText}}</p>
+        <a href="{{base}}/" class="btn btn-gold mt-10">{{icon:arrow-left}} {{t:pages.back}}</a>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- @include footer -->
+<!-- @include overlays -->
+</body>
+</html>

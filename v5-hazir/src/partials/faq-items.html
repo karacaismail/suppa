@@ -1,0 +1,20 @@
+<div class="border-b border-ink/15">
+  <h3><button type="button" id="faq-b1" class="flex w-full items-center justify-between gap-6 py-7 text-left text-lg font-semibold transition-colors hover:text-gold sm:text-xl" :aria-expanded="open === 1" aria-expanded="false" aria-controls="faq-p1" @click="open = open === 1 ? 0 : 1">{{t:faq.q1}}<span class="acc-icon grid h-10 w-10 shrink-0 place-items-center rounded-full border border-ink/20 text-gold">{{icon:plus}}</span></button></h3>
+  <div id="faq-p1" role="region" aria-labelledby="faq-b1" class="acc-panel" :data-open="open === 1"><div><p class="max-w-2xl pb-8 text-ink-2">{{h:faq.a1Html}}</p></div></div>
+</div>
+<div class="border-b border-ink/15">
+  <h3><button type="button" id="faq-b2" class="flex w-full items-center justify-between gap-6 py-7 text-left text-lg font-semibold transition-colors hover:text-gold sm:text-xl" :aria-expanded="open === 2" aria-expanded="false" aria-controls="faq-p2" @click="open = open === 2 ? 0 : 2">{{t:faq.q2}}<span class="acc-icon grid h-10 w-10 shrink-0 place-items-center rounded-full border border-ink/20 text-gold">{{icon:plus}}</span></button></h3>
+  <div id="faq-p2" role="region" aria-labelledby="faq-b2" class="acc-panel" :data-open="open === 2"><div><p class="max-w-2xl pb-8 text-ink-2">{{h:faq.a2Html}}</p></div></div>
+</div>
+<div class="border-b border-ink/15">
+  <h3><button type="button" id="faq-b3" class="flex w-full items-center justify-between gap-6 py-7 text-left text-lg font-semibold transition-colors hover:text-gold sm:text-xl" :aria-expanded="open === 3" aria-expanded="false" aria-controls="faq-p3" @click="open = open === 3 ? 0 : 3">{{t:faq.q3}}<span class="acc-icon grid h-10 w-10 shrink-0 place-items-center rounded-full border border-ink/20 text-gold">{{icon:plus}}</span></button></h3>
+  <div id="faq-p3" role="region" aria-labelledby="faq-b3" class="acc-panel" :data-open="open === 3"><div><p class="max-w-2xl pb-8 text-ink-2">{{h:faq.a3Html}}</p></div></div>
+</div>
+<div class="border-b border-ink/15">
+  <h3><button type="button" id="faq-b4" class="flex w-full items-center justify-between gap-6 py-7 text-left text-lg font-semibold transition-colors hover:text-gold sm:text-xl" :aria-expanded="open === 4" aria-expanded="false" aria-controls="faq-p4" @click="open = open === 4 ? 0 : 4">{{t:faq.q4}}<span class="acc-icon grid h-10 w-10 shrink-0 place-items-center rounded-full border border-ink/20 text-gold">{{icon:plus}}</span></button></h3>
+  <div id="faq-p4" role="region" aria-labelledby="faq-b4" class="acc-panel" :data-open="open === 4"><div><p class="max-w-2xl pb-8 text-ink-2">{{h:faq.a4Html}}</p></div></div>
+</div>
+<div class="border-b border-ink/15">
+  <h3><button type="button" id="faq-b5" class="flex w-full items-center justify-between gap-6 py-7 text-left text-lg font-semibold transition-colors hover:text-gold sm:text-xl" :aria-expanded="open === 5" aria-expanded="false" aria-controls="faq-p5" @click="open = open === 5 ? 0 : 5">{{t:faq.q5}}<span class="acc-icon grid h-10 w-10 shrink-0 place-items-center rounded-full border border-ink/20 text-gold">{{icon:plus}}</span></button></h3>
+  <div id="faq-p5" role="region" aria-labelledby="faq-b5" class="acc-panel" :data-open="open === 5"><div><p class="max-w-2xl pb-8 text-ink-2">{{h:faq.a5Html}}</p></div></div>
+</div>

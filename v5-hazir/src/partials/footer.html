@@ -1,0 +1,70 @@
+<footer class="theme-dark relative overflow-hidden bg-coal-900 text-ink" aria-labelledby="footer-title">
+  <!-- Layer 1 — cinematic contact CTA -->
+  <section class="relative isolate overflow-hidden border-b border-line/10">
+    <div class="absolute inset-0 -z-10 lg:left-[45%]" aria-hidden="true">
+      <div class="absolute inset-[-10%_0]" data-parallax="-10">
+        <img src="/images/products/product-02/dana-fume-salam-04.webp" srcset="/images/products/product-02/dana-fume-salam-04-sm.webp 440w, /images/products/product-02/dana-fume-salam-04.webp 768w" sizes="(min-width: 1024px) 55vw, 100vw" width="768" height="1376" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover object-[50%_60%]">
+      </div>
+      <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(8,8,8,0.55),rgba(8,8,8,0.92))] lg:bg-[linear-gradient(90deg,#080808_0%,rgba(8,8,8,0.55)_35%,rgba(8,8,8,0.15)_75%),linear-gradient(180deg,rgba(8,8,8,0)_60%,#080808_100%)]"></div>
+    </div>
+    <img src="/images/hero/smoke-white.webp" alt="" aria-hidden="true" loading="lazy" class="smoke-layer animate-drift-2 absolute inset-0 h-full w-full object-cover opacity-[0.12]">
+    <div class="container-site relative grid gap-10 py-28 md:py-40 lg:grid-cols-12 lg:items-end">
+      <div class="lg:col-span-8">
+        <p class="eyebrow mb-8" data-reveal="up">{{t:footer.ctaEyebrow}}</p>
+        <h2 id="footer-title" class="display max-w-[12ch] text-[clamp(3.4rem,8.4vw,9rem)] text-cream" data-split>{{h:footer.ctaTitleHtml}}</h2>
+      </div>
+      <div class="border border-cream/10 bg-coal-900/75 p-7 backdrop-blur-md lg:col-span-4" data-reveal="up">
+        <p class="lead mb-8 max-w-md">{{t:footer.ctaText}}</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="{{base}}/contact" class="btn btn-gold">{{t:footer.ctaBtn}} {{icon:arrow-right}}</a>
+          <a href="#" data-wa-link class="btn btn-ghost">{{icon:whatsapp-logo}} {{t:footer.ctaWa}}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Layer 2 — four columns -->
+  <div class="container-site grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
+    <div class="lg:col-span-4">
+      <a href="{{base}}/" class="inline-block" aria-label="SUPPA CO Double Smoke">
+        <img src="/images/logo/suppa-logo-gold-sm.webp" width="520" height="132" alt="SUPPA CO Double Smoke" class="h-12 w-auto" loading="lazy">
+      </a>
+      <p class="mt-6 max-w-xs text-sm leading-relaxed text-ink-2">{{t:footer.brandText}}</p>
+      {{render:socialLinks}}
+    </div>
+    <nav class="lg:col-span-2" aria-label="{{t:footer.colNav}}">
+      <h3 class="mb-5 text-[11px] font-semibold uppercase tracking-eyebrow text-gold">{{t:footer.colNav}}</h3>
+      <ul class="space-y-3 text-sm">
+        <li><a class="text-ink-2 transition-colors hover:text-ink" href="{{base}}/">{{t:nav.home}}</a></li>
+        <li><a class="text-ink-2 transition-colors hover:text-ink" href="{{base}}/about">{{t:nav.about}}</a></li>
+        <li><a class="text-ink-2 transition-colors hover:text-ink" href="{{base}}/products">{{t:nav.products}}</a></li>
+        <li><a class="text-ink-2 transition-colors hover:text-ink" href="{{base}}/gallery">{{t:nav.gallery}}</a></li>
+        <li><a class="text-ink-2 transition-colors hover:text-ink" href="{{base}}/contact">{{t:nav.contact}}</a></li>
+      </ul>
+    </nav>
+    <nav class="lg:col-span-3" aria-label="{{t:footer.colProducts}}">
+      <h3 class="mb-5 text-[11px] font-semibold uppercase tracking-eyebrow text-gold">{{t:footer.colProducts}}</h3>
+      {{render:footerProducts}}
+    </nav>
+    <div class="lg:col-span-3">
+      <h3 class="mb-5 text-[11px] font-semibold uppercase tracking-eyebrow text-gold">{{t:footer.colContact}}</h3>
+      {{render:contactList}}
+    </div>
+  </div>
+
+  <!-- Layer 3 — legal -->
+  <div class="border-t border-line/10">
+    <div class="container-site flex flex-col gap-4 py-7 text-xs text-ink-2 md:flex-row md:items-center md:justify-between">
+      <p>© {{year}} SUPPA CO Double Smoke. {{t:footer.rights}}</p>
+      <ul class="flex flex-wrap gap-x-6 gap-y-2">
+        <li><a class="transition-colors hover:text-ink" href="{{base}}/privacy">{{t:footer.privacy}}</a></li>
+        <li><a class="transition-colors hover:text-ink" href="{{base}}/kvkk">{{t:footer.kvkk}}</a></li>
+        <li><a class="transition-colors hover:text-ink" href="{{base}}/cookies">{{t:footer.cookies}}</a></li>
+        <li><a class="transition-colors hover:text-ink" href="{{base}}/legal">{{t:footer.legal}}</a></li>
+      </ul>
+      <button type="button" data-scroll-top class="group inline-flex items-center gap-2 uppercase tracking-wideish transition-colors hover:text-gold">
+        {{t:footer.backTop}} <span class="transition-transform duration-500 group-hover:-translate-y-1">{{icon:arrow-up}}</span>
+      </button>
+    </div>
+  </div>
+</footer>

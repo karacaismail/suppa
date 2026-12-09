@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="tr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUPPA CO — Double Smoke</title>
+<meta name="description" content="SUPPA CO — Double Smoke. Premium füme dana ürünleri.">
+<meta name="theme-color" content="#17120F">
+<script>
+  // Set theme + language before paint to avoid a flash
+  (function () {
+    var d = document.documentElement, t, l;
+    try { t = localStorage.getItem('suppa-theme'); l = localStorage.getItem('suppa-lang'); } catch (e) {}
+    d.dataset.theme = t === 'light' || t === 'dark' ? t : 'dark';
+    if (l === 'en' || l === 'tr') d.lang = l;
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..700&family=Bodoni+Moda:opsz,wght@6..96,400..700&display=swap">
+<link rel="preload" as="image" href="assets/img/antrikot-6-768.webp" imagesrcset="assets/img/antrikot-6-440.webp 440w, assets/img/antrikot-6-768.webp 768w" imagesizes="(max-width: 899px) 100vw, 46vh">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="assets/img/suppa-logo.png">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">İçeriğe geç</a>
+
+<header class="site-header" id="top">
+  <a class="brand" href="#hero" aria-label="SUPPA CO Double Smoke">
+    <img src="assets/img/suppa-logo.webp" width="900" height="226" alt="SUPPA CO Double Smoke">
+  </a>
+  <nav class="nav" id="nav" aria-label="Ana menü">
+    <ul>
+      <li><a href="#character" data-i18n="nav.products">Ürünler</a></li>
+      <li><a href="#cut" data-i18n="nav.cut">Kesim</a></li>
+      <li><a href="#signature" data-i18n="nav.signature">İmza</a></li>
+      <li><a href="#collection" data-i18n="nav.collection">Koleksiyon</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">İletişim</a></li>
+    </ul>
+  </nav>
+  <div class="controls">
+    <div class="lang" role="group" aria-label="Dil / Language">
+      <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button type="button" class="theme-toggle" id="themeToggle" aria-label="Açık moda geç">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    </button>
+    <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">
+      <span class="sr" data-i18n="menu">Menü</span><i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- SCENE 01 — THE ART OF SMOKE -->
+<section class="scene hero tone-base" id="hero" aria-labelledby="hero-title">
+  <canvas class="smoke" aria-hidden="true"></canvas>
+  <div class="hero__light" aria-hidden="true"></div>
+  <figure class="hero__media">
+    <img class="hero__img hero__img--dark" src="assets/img/antrikot-6-768.webp" srcset="assets/img/antrikot-6-440.webp 440w, assets/img/antrikot-6-768.webp 768w" sizes="(max-width: 899px) 100vw, 46vh" width="768" height="1376" alt="" data-i18n-alt="alt.heroDark" fetchpriority="high">
+    <img class="hero__img hero__img--light" src="assets/img/antrikot-1-768.webp" srcset="assets/img/antrikot-1-440.webp 440w, assets/img/antrikot-1-768.webp 768w" sizes="(max-width: 899px) 100vw, 46vh" width="768" height="1376" alt="" data-i18n-alt="alt.heroLight" loading="lazy">
+  </figure>
+  <div class="hero__copy">
+    <p class="lockup" aria-hidden="true"><span>SUPPA CO</span><span>Double Smoke</span></p>
+    <h1 id="hero-title" class="display hero__title">
+      <span class="line"><span data-i18n="hero.t1">DUMANIN</span></span>
+      <span class="line"><span data-i18n="hero.t2">SANATI.</span></span>
+    </h1>
+    <p class="hero__sub" data-i18n="hero.sub">Zamanla işlenir. Dumanla tanımlanır.</p>
+  </div>
+  <a class="scroll-cue" href="#character"><span data-i18n="scroll">Kaydırın</span><i aria-hidden="true"></i></a>
+</section>
+
+<!-- SCENE 02 — THE CHARACTER OF MEAT -->
+<section class="scene character tone-studio" id="character" aria-labelledby="char-title">
+  <div class="character__stage">
+    <h2 id="char-title" class="character__title" data-i18n="char.title">Etin karakteri</h2>
+    <p class="character__count" aria-hidden="true"><b class="js-count">1</b><span>/ 4</span></p>
+    <ol class="character__list">
+      <li class="char" data-product="antrikot">
+        <figure class="char__frame">
+          <img src="assets/img/antrikot-1-768.webp" srcset="assets/img/antrikot-1-440.webp 440w, assets/img/antrikot-1-768.webp 768w" sizes="(max-width: 899px) 100vw, 44vh" width="768" height="1376" loading="lazy" alt="" data-i18n-alt="p.antrikot.name">
+        </figure>
+        <figure class="char__detail" aria-hidden="true"><img src="assets/img/antrikot-3-440.webp" width="440" height="788" loading="lazy" alt=""></figure>
+        <div class="char__text">
+          <h3 class="display char__name" data-i18n="p.antrikot.name">Dana Antrikot Füme</h3>
+          <p class="char__alt" data-i18n="p.antrikot.alt">Smoked Beef Entrecôte</p>
+          <p class="char__desc" data-i18n="p.antrikot.desc"></p>
+        </div>
+      </li>
+      <li class="char" data-product="salam">
+        <figure class="char__frame">
+          <img src="assets/img/salam-1-768.webp" srcset="assets/img/salam-1-440.webp 440w, assets/img/salam-1-768.webp 768w" sizes="(max-width: 899px) 100vw, 44vh" width="768" height="1376" loading="lazy" alt="" data-i18n-alt="p.salam.name">
+        </figure>
+        <figure class="char__detail" aria-hidden="true"><img src="assets/img/salam-3-440.webp" width="440" height="788" loading="lazy" alt=""></figure>
+        <div class="char__text">
+          <h3 class="display char__name" data-i18n="p.salam.name">Dana Füme Salam</h3>
+          <p class="char__alt" data-i18n="p.salam.alt">Beef Smoked Salami</p>
+          <p class="char__desc" data-i18n="p.salam.desc"></p>
+        </div>
+      </li>
+      <li class="char" data-product="kontrafile">
+        <figure class="char__frame">
+          <img src="assets/img/kontrafile-1-768.webp" srcset="assets/img/kontrafile-1-440.webp 440w, assets/img/kontrafile-1-768.webp 768w" sizes="(max-width: 899px) 100vw, 44vh" width="768" height="1376" loading="lazy" alt="" data-i18n-alt="p.kontrafile.name">
+        </figure>
+        <figure class="char__detail" aria-hidden="true"><img src="assets/img/kontrafile-3-440.webp" width="440" height="788" loading="lazy" alt=""></figure>
+        <div class="char__text">
+          <h3 class="display char__name" data-i18n="p.kontrafile.name">Dana Kontrafile Kuru Et</h3>
+          <p class="char__alt" data-i18n="p.kontrafile.alt">Dry-Aged Beef Striploin</p>
+          <p class="char__desc" data-i18n="p.kontrafile.desc"></p>
+        </div>
+      </li>
+      <li class="char" data-product="roastbeef">
+        <figure class="char__frame">
+          <img src="assets/img/roastbeef-1-768.webp" srcset="assets/img/roastbeef-1-440.webp 440w, assets/img/roastbeef-1-768.webp 768w" sizes="(max-width: 899px) 100vw, 44vh" width="768" height="1376" loading="lazy" alt="" data-i18n-alt="p.roastbeef.name">
+        </figure>
+        <figure class="char__detail" aria-hidden="true"><img src="assets/img/roastbeef-3-440.webp" width="440" height="788" loading="lazy" alt=""></figure>
+        <div class="char__text">
+          <h3 class="display char__name" data-i18n="p.roastbeef.name">Karabiberli Roastbeef Füme</h3>
+          <p class="char__alt" data-i18n="p.roastbeef.alt">Black Pepper Roast Beef</p>
+          <p class="char__desc" data-i18n="p.roastbeef.desc"></p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- SCENE 03 — THE PERFECT CUT -->
+<section class="scene cut tone-base" id="cut" aria-labelledby="cut-title">
+  <div class="cut__stage">
+    <div class="cut__copy">
+      <h2 id="cut-title" class="display cut__title">
+        <span class="line"><span data-i18n="cut.t1">HER KESİMİN</span></span>
+        <span class="line"><span data-i18n="cut.t2">BİR KARAKTERİ</span></span>
+        <span class="line"><span data-i18n="cut.t3">VAR.</span></span>
+      </h2>
+      <p class="cut__sub" data-i18n="cut.sub">Belirgin dokular. Zengin karakter. Füme dananın şaşmaz kimliği.</p>
+      <ol class="cut__steps" aria-label="Detaylar">
+        <li class="is-active" data-i18n="p.antrikot.name">Dana Antrikot Füme</li>
+        <li data-i18n="p.roastbeef.name">Karabiberli Roastbeef Füme</li>
+        <li data-i18n="p.kontrafile.name">Dana Kontrafile Kuru Et</li>
+        <li data-i18n="p.salam.name">Dana Füme Salam</li>
+      </ol>
+    </div>
+
+    <div class="cut__frame" aria-hidden="true">
+      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+      <span class="ruler ruler--y"></span><span class="ruler ruler--x"></span>
+      <div class="cut__layer" data-step="0">
+        <img src="assets/img/antrikot-2-768.webp" srcset="assets/img/antrikot-2-440.webp 440w, assets/img/antrikot-2-768.webp 768w" sizes="(max-width: 899px) 90vw, 48vh" width="768" height="1376" loading="lazy" alt="">
+        <span class="note" style="--x:46%;--y:33%" data-side="r"><i></i><em data-i18n="note.surface">Füme dış yüzey</em></span>
+      </div>
+      <div class="cut__layer" data-step="1">
+        <img src="assets/img/antrikot-3-768.webp" srcset="assets/img/antrikot-3-440.webp 440w, assets/img/antrikot-3-768.webp 768w" sizes="(max-width: 899px) 90vw, 48vh" width="768" height="1376" loading="lazy" alt="">
+        <span class="note" style="--x:52%;--y:38%" data-side="r"><i></i><em data-i18n="note.marbling">Doğal mermer doku</em></span>
+        <span class="note" style="--x:14%;--y:12%" data-side="r"><i></i><em data-i18n="note.net">File sarım</em></span>
+      </div>
+      <div class="cut__layer" data-step="2">
+        <img src="assets/img/roastbeef-3-768.webp" srcset="assets/img/roastbeef-3-440.webp 440w, assets/img/roastbeef-3-768.webp 768w" sizes="(max-width: 899px) 90vw, 48vh" width="768" height="1376" loading="lazy" alt="">
+        <span class="note" style="--x:20%;--y:38%" data-side="r"><i></i><em data-i18n="note.pepper">Karabiber kabuğu</em></span>
+        <span class="note" style="--x:74%;--y:62%" data-side="l"><i></i><em data-i18n="note.section">Kesit</em></span>
+      </div>
+      <div class="cut__layer" data-step="3">
+        <img src="assets/img/kontrafile-3-768.webp" srcset="assets/img/kontrafile-3-440.webp 440w, assets/img/kontrafile-3-768.webp 768w" sizes="(max-width: 899px) 90vw, 48vh" width="768" height="1376" loading="lazy" alt="">
+        <span class="note" style="--x:56%;--y:14%" data-side="l"><i></i><em data-i18n="note.outer">Koyu dış katman</em></span>
+        <span class="note" style="--x:30%;--y:56%" data-side="r"><i></i><em data-i18n="note.section">Kesit</em></span>
+      </div>
+      <div class="cut__layer" data-step="4">
+        <img src="assets/img/salam-3-768.webp" srcset="assets/img/salam-3-440.webp 440w, assets/img/salam-3-768.webp 768w" sizes="(max-width: 899px) 90vw, 48vh" width="768" height="1376" loading="lazy" alt="">
+        <span class="note" style="--x:44%;--y:44%" data-side="r"><i></i><em data-i18n="note.section">Kesit</em></span>
+        <span class="note" style="--x:92%;--y:40%" data-side="l"><i></i><em data-i18n="note.casing">Füme kabuk</em></span>
+      </div>
+      <span class="cut__scale"><b class="js-zoom">1.0</b>×</span>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 04 — DOUBLE SMOKE -->
+<section class="scene signature tone-night" id="signature" aria-labelledby="sig-title">
+  <canvas class="smoke" aria-hidden="true"></canvas>
+  <div class="signature__stage">
+    <div class="signature__spot" aria-hidden="true"></div>
+    <div class="signature__media" aria-hidden="true">
+      <img class="exp exp--a" src="assets/img/roastbeef-7-768.webp" srcset="assets/img/roastbeef-7-440.webp 440w, assets/img/roastbeef-7-768.webp 768w" sizes="(max-width: 899px) 80vw, 46vh" width="768" height="1376" loading="lazy" alt="">
+      <img class="exp exp--b" src="assets/img/roastbeef-7-768.webp" srcset="assets/img/roastbeef-7-440.webp 440w, assets/img/roastbeef-7-768.webp 768w" sizes="(max-width: 899px) 80vw, 46vh" width="768" height="1376" loading="lazy" alt="">
+      <img class="exp exp--c" src="assets/img/kontrafile-6-768.webp" srcset="assets/img/kontrafile-6-440.webp 440w, assets/img/kontrafile-6-768.webp 768w" sizes="(max-width: 899px) 80vw, 46vh" width="768" height="1376" loading="lazy" alt="">
+      <img class="exp exp--d" src="assets/img/antrikot-6-768.webp" srcset="assets/img/antrikot-6-440.webp 440w, assets/img/antrikot-6-768.webp 768w" sizes="(max-width: 899px) 80vw, 46vh" width="768" height="1376" loading="lazy" alt="">
+    </div>
+    <h2 id="sig-title" class="display signature__title">
+      <span class="line sig-a"><span data-i18n="sig.t1">DUMANDAN FAZLASI.</span></span>
+      <span class="line sig-b"><span data-i18n="sig.t2">BİR İMZA.</span></span>
+    </h2>
+    <div class="signature__brand">
+      <p class="signature__mark"><span>SUPPA CO</span><span>Double Smoke</span></p>
+      <p class="signature__text" data-i18n="sig.text">İlk bakışta tanınan bir isim: etikette, tahtada, sofrada.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 05 — THE COLLECTION -->
+<section class="scene collection tone-base" id="collection" aria-labelledby="col-title">
+  <div class="collection__head">
+    <h2 id="col-title" class="display collection__title" data-i18n="col.title">KOLEKSİYON.</h2>
+    <p class="collection__sub" data-i18n="col.sub">Dört ürün, her biri kendi karakteriyle.</p>
+  </div>
+  <ul class="collection__grid">
+    <li class="card" data-product="antrikot">
+      <button type="button" class="card__btn" data-open="antrikot">
+        <span class="card__media"><img src="assets/img/antrikot-2-768.webp" srcset="assets/img/antrikot-2-440.webp 440w, assets/img/antrikot-2-768.webp 768w" sizes="(max-width: 899px) 92vw, 30vw" width="768" height="1376" loading="lazy" alt=""></span>
+        <span class="card__body">
+          <span class="card__name display" data-i18n="p.antrikot.name">Dana Antrikot Füme</span>
+          <span class="card__rule" aria-hidden="true"></span>
+          <span class="card__link" data-i18n="discover">Ürünü keşfet</span>
+        </span>
+      </button>
+    </li>
+    <li class="card" data-product="salam">
+      <button type="button" class="card__btn" data-open="salam">
+        <span class="card__media"><img src="assets/img/salam-2-768.webp" srcset="assets/img/salam-2-440.webp 440w, assets/img/salam-2-768.webp 768w" sizes="(max-width: 899px) 92vw, 30vw" width="768" height="1376" loading="lazy" alt=""></span>
+        <span class="card__body">
+          <span class="card__name display" data-i18n="p.salam.name">Dana Füme Salam</span>
+          <span class="card__rule" aria-hidden="true"></span>
+          <span class="card__link" data-i18n="discover">Ürünü keşfet</span>
+        </span>
+      </button>
+    </li>
+    <li class="card" data-product="kontrafile">
+      <button type="button" class="card__btn" data-open="kontrafile">
+        <span class="card__media"><img src="assets/img/kontrafile-2-768.webp" srcset="assets/img/kontrafile-2-440.webp 440w, assets/img/kontrafile-2-768.webp 768w" sizes="(max-width: 899px) 92vw, 30vw" width="768" height="1376" loading="lazy" alt=""></span>
+        <span class="card__body">
+          <span class="card__name display" data-i18n="p.kontrafile.name">Dana Kontrafile Kuru Et</span>
+          <span class="card__rule" aria-hidden="true"></span>
+          <span class="card__link" data-i18n="discover">Ürünü keşfet</span>
+        </span>
+      </button>
+    </li>
+    <li class="card" data-product="roastbeef">
+      <button type="button" class="card__btn" data-open="roastbeef">
+        <span class="card__media"><img src="assets/img/roastbeef-2-768.webp" srcset="assets/img/roastbeef-2-440.webp 440w, assets/img/roastbeef-2-768.webp 768w" sizes="(max-width: 899px) 92vw, 30vw" width="768" height="1376" loading="lazy" alt=""></span>
+        <span class="card__body">
+          <span class="card__name display" data-i18n="p.roastbeef.name">Karabiberli Roastbeef Füme</span>
+          <span class="card__rule" aria-hidden="true"></span>
+          <span class="card__link" data-i18n="discover">Ürünü keşfet</span>
+        </span>
+      </button>
+    </li>
+  </ul>
+</section>
+
+<!-- SCENE 06 — THE SUPPA EXPERIENCE -->
+<section class="scene taste tone-studio" id="experience" aria-labelledby="taste-title">
+  <figure class="taste__img taste__img--a" data-speed="-12"><img src="assets/img/antrikot-4-768.webp" srcset="assets/img/antrikot-4-440.webp 440w, assets/img/antrikot-4-768.webp 768w" sizes="(max-width: 899px) 60vw, 24vw" width="768" height="1376" loading="lazy" alt="" data-i18n-alt="alt.tasteA"></figure>
+  <figure class="taste__img taste__img--b" data-speed="10"><img src="assets/img/kontrafile-4-768.webp" srcset="assets/img/kontrafile-4-440.webp 440w, assets/img/kontrafile-4-768.webp 768w" sizes="(max-width: 899px) 60vw, 22vw" width="768" height="1376" loading="lazy" alt="" data-i18n-alt="alt.tasteB"></figure>
+  <figure class="taste__img taste__img--c" data-speed="-6"><img src="assets/img/roastbeef-4-768.webp" srcset="assets/img/roastbeef-4-440.webp 440w, assets/img/roastbeef-4-768.webp 768w" sizes="(max-width: 899px) 60vw, 18vw" width="768" height="1376" loading="lazy" alt="" data-i18n-alt="alt.tasteC"></figure>
+  <div class="taste__copy">
+    <h2 id="taste-title" class="display taste__title">
+      <span class="line"><span data-i18n="taste.t1">İYİ ZEVK</span></span>
+      <span class="line"><span data-i18n="taste.t2">ASLA BİR</span></span>
+      <span class="line"><span data-i18n="taste.t3">TESADÜF DEĞİLDİR.</span></span>
+    </h2>
+    <p class="taste__text" data-i18n="taste.text"></p>
+  </div>
+</section>
+
+<!-- SCENE 07 — GET IN TOUCH -->
+<section class="scene contact tone-wine" id="contact" aria-labelledby="contact-title">
+  <div class="contact__inner">
+    <h2 id="contact-title" class="display contact__title">
+      <span class="line"><span data-i18n="contact.t1">SUPPA DÜNYASINI</span></span>
+      <span class="line"><span data-i18n="contact.t2">KEŞFEDİN.</span></span>
+    </h2>
+    <p class="contact__sub" data-i18n="contact.sub">Premium füme dananın karakterini deneyimleyin.</p>
+    <a class="cta" href="mailto:info@suppa.example?subject=SUPPA%20CO" data-i18n="contact.cta">İş birliği talebi gönderin</a>
+
+    <dl class="contact__info">
+      <div><dt data-i18n="contact.email">E-posta</dt><dd><a href="mailto:info@suppa.example">info@suppa.example</a></dd></div>
+      <div><dt data-i18n="contact.phone">Telefon</dt><dd><a href="tel:+900000000000">+90 000 000 00 00</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="#" data-placeholder>@suppaco</a></dd></div>
+      <div><dt data-i18n="contact.address">Adres</dt><dd data-i18n="contact.addressValue">Adres bilgisi eklenecek</dd></div>
+    </dl>
+  </div>
+
+  <footer class="footer">
+    <img class="footer__logo" src="assets/img/suppa-logo.webp" width="900" height="226" alt="SUPPA CO Double Smoke" loading="lazy">
+    <p class="footer__company" data-i18n="footer.company">SUPPA CO — Double Smoke. Şirket unvanı ve vergi bilgileri eklenecek.</p>
+    <p class="footer__copy">© 2026 SUPPA CO. <span data-i18n="footer.rights">Tüm hakları saklıdır.</span></p>
+    <a class="footer__top" href="#hero" data-i18n="footer.top">Başa dön</a>
+  </footer>
+</section>
+
+</main>
+
+<!-- Product dialog -->
+<dialog class="product-dialog tone-base" id="productDialog" aria-labelledby="pdTitle">
+  <div class="pd">
+    <button type="button" class="pd__close" data-close data-i18n="close">Kapat</button>
+    <div class="pd__gallery" id="pdGallery" tabindex="0" aria-label="Galeri"></div>
+    <div class="pd__text">
+      <h2 class="display pd__title" id="pdTitle"></h2>
+      <p class="pd__alt" id="pdAlt"></p>
+      <p class="pd__desc" id="pdDesc"></p>
+      <a class="cta cta--small" href="#contact" data-close data-i18n="pd.ask">Bu ürün için iletişime geçin</a>
+    </div>
+  </div>
+</dialog>
+
+<div class="grain" aria-hidden="true"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

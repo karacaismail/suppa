@@ -1,0 +1,433 @@
+<!-- @include head -->
+  <link rel="preload" as="image" href="/images/products/product-04/karabiberli-roastbeef-fume-01.webp" imagesrcset="/images/products/product-04/karabiberli-roastbeef-fume-01-sm.webp 440w, /images/products/product-04/karabiberli-roastbeef-fume-01.webp 768w" imagesizes="(min-width: 1024px) 54vw, 100vw" fetchpriority="high">
+  {{render:jsonLd}}
+</head>
+<body class="grain" data-page="home" data-nav="home">
+<!-- @include header -->
+
+<main id="main">
+
+  <!-- ════════ 01 HERO — cinematic layered scene (WebGL on capable desktops) ════════ -->
+  <section id="hero" class="hero theme-dark relative isolate overflow-hidden bg-coal-900" data-hero aria-labelledby="hero-title">
+    <div class="absolute inset-0" data-hero-scene aria-hidden="true">
+      <div class="absolute inset-0 bg-[radial-gradient(55%_65%_at_72%_58%,rgba(148,99,26,0.30),transparent_70%)]"></div>
+      <div class="hero-photo absolute inset-x-0 bottom-0 top-[6%] lg:inset-y-0 lg:left-auto lg:right-[2%] lg:w-[54%]" data-hero-photo>
+        <img src="/images/products/product-04/karabiberli-roastbeef-fume-01.webp" srcset="/images/products/product-04/karabiberli-roastbeef-fume-01-sm.webp 440w, /images/products/product-04/karabiberli-roastbeef-fume-01.webp 768w"
+             sizes="(min-width: 1024px) 54vw, 100vw" width="768" height="1376" alt="" fetchpriority="high" decoding="async"
+             class="h-full w-full object-cover object-[50%_62%] brightness-[.92] contrast-[1.08]">
+      </div>
+      <img src="/images/hero/smoke-trail.webp" alt="" class="smoke-layer animate-drift absolute -right-[10%] top-[8%] w-[90%] opacity-25 lg:w-[70%]" data-hero-smoke loading="eager" decoding="async">
+      <img src="/images/hero/smoke-white.webp" alt="" class="smoke-layer animate-drift-2 absolute -bottom-[10%] left-[20%] w-[95%] opacity-[0.14] lg:w-[75%]" data-hero-smoke decoding="async">
+      <canvas data-hero-gl class="pointer-events-none opacity-0 transition-opacity duration-[1600ms]"></canvas>
+      <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(8,8,8,0.75)_0%,rgba(8,8,8,0)_28%,rgba(8,8,8,0.15)_50%,#080808_92%)] lg:bg-[linear-gradient(90deg,#080808_0%,rgba(8,8,8,0.88)_30%,rgba(8,8,8,0)_62%),linear-gradient(180deg,rgba(8,8,8,0)_70%,#080808_100%)]"></div>
+    </div>
+
+    <div class="container-site relative z-10 flex h-full flex-col justify-end pb-32 lg:justify-center lg:pb-6 lg:pt-16" data-hero-content>
+      <p class="eyebrow" data-hero-in>{{t:hero.eyebrow}}</p>
+      <h1 id="hero-title" class="hero-title display mt-6 max-w-[11ch] text-[clamp(3.7rem,11vw,10.8rem)] text-cream" data-hero-title aria-label="{{t:hero.titlePlain}}">{{h:hero.titleHtml}}</h1>
+      <p class="mt-7 flex items-center gap-4 font-sans text-[11px] font-semibold uppercase tracking-[0.32em] text-cream/75 sm:text-xs" data-hero-in>
+        <span class="h-px w-10 bg-brand-red" aria-hidden="true"></span>{{t:hero.sub}}
+      </p>
+      <div class="mt-10 flex flex-wrap gap-3" data-hero-in>
+        <a href="#collection" class="btn btn-gold">{{t:hero.cta1}} {{icon:arrow-right}}</a>
+        <a href="#story" class="btn btn-ghost">{{t:hero.cta2}}</a>
+      </div>
+    </div>
+
+    <div class="absolute inset-x-0 bottom-0 z-10" data-hero-in>
+      <div class="container-site flex items-end justify-between gap-6 pb-7 sm:pr-28">
+        <a href="#kurumsal" class="group hidden items-center gap-3 text-[11px] font-semibold uppercase tracking-wideish text-cream/70 transition-colors hover:text-gold sm:inline-flex">
+          <span class="grid h-9 w-9 place-items-center rounded-full border border-cream/20 transition-colors group-hover:border-gold">{{icon:briefcase}}</span>{{t:hero.business}}
+        </a>
+        <div class="flex flex-col items-center gap-3 text-[10px] font-semibold uppercase tracking-eyebrow text-cream/50 max-sm:mx-auto">
+          <span>{{t:hero.scroll}}</span><span class="scroll-cue" aria-hidden="true"></span>
+        </div>
+        <p class="hidden text-right text-[11px] uppercase tracking-wideish text-cream/50 sm:block">
+          <span class="block font-display text-2xl tracking-normal text-gold">04</span>{{t:hero.visualNote}}
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ 02 BRAND STATEMENT ════════ -->
+  <section id="about-intro" class="theme-paper relative overflow-hidden pb-28 pt-28 lg:pb-40 lg:pt-40" aria-labelledby="statement-title">
+    <div aria-hidden="true" class="pointer-events-none absolute left-0 top-10 select-none whitespace-nowrap font-display text-[19vw] font-bold uppercase leading-none text-outline" data-marquee>
+      Double Smoke · Suppa Co · Double Smoke · Suppa Co ·
+    </div>
+    <div class="container-site relative grid gap-y-20 lg:grid-cols-12 lg:gap-x-10">
+      <div class="lg:col-span-7 lg:pt-24">
+        <p class="eyebrow" data-reveal="up">{{t:statement.eyebrow}}</p>
+        <h2 id="statement-title" class="display h-lg mt-8 text-ink" data-split>{{h:statement.titleHtml}}</h2>
+        <div class="mt-12 grid max-w-2xl gap-6 sm:grid-cols-2" data-reveal="up">
+          <p class="text-ink-2">{{t:statement.body1}}</p>
+          <p class="text-ink-2">{{t:statement.body2}}</p>
+        </div>
+        <a href="#collection" class="group mt-12 inline-flex items-center gap-4 text-[12px] font-semibold uppercase tracking-wideish" data-reveal="up">
+          <span class="grid h-14 w-14 place-items-center rounded-full border border-ink/20 transition-all duration-500 group-hover:border-gold group-hover:bg-gold group-hover:text-coal-900">{{icon:arrow-down-right}}</span>
+          {{t:statement.cta}}
+        </a>
+      </div>
+      <div class="relative lg:col-span-5">
+        <figure class="relative ml-auto w-[82%] lg:w-full">
+          <div class="img-frame aspect-[4/5]" data-reveal="mask">
+            <div class="absolute inset-[-12%_0]" data-parallax="-12">{{img:dana-antrikot-fume-03|h-full w-full object-cover|(min-width: 1024px) 36vw, 80vw}}</div>
+          </div>
+          <figcaption class="mt-4 flex items-center gap-3 text-[11px] uppercase tracking-wideish text-ink-2"><span class="h-px w-6 bg-gold"></span>{{t:statement.caption}}</figcaption>
+        </figure>
+        <div class="img-frame absolute -bottom-12 left-0 aspect-[3/4] w-[44%] border-[10px] border-bg shadow-2xl shadow-black/30 lg:-left-24 lg:w-[48%]" data-parallax="10" data-reveal="mask">
+          {{img:dana-kontrafile-kuru-et-06|h-full w-full object-cover|(min-width: 1024px) 18vw, 44vw}}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ 03 PRODUCT COLLECTION — horizontal editorial ════════ -->
+  {{render:productShowcase}}
+
+  <!-- ════════ 04 DOUBLE SMOKE STORY — pinned scroll sequence ════════ -->
+  <section id="story" class="theme-dark relative bg-coal-900 text-ink" data-story aria-labelledby="story-title">
+    <h2 id="story-title" class="sr-only">{{t:story.eyebrow}}</h2>
+    <div class="story-stage relative overflow-hidden" data-story-stage>
+      <div class="absolute inset-0 lg:left-[42%]" data-story-media aria-hidden="true">
+        <div class="story-frame" data-frame="1">{{img:dana-kontrafile-kuru-et-04||(min-width: 1024px) 58vw, 100vw}}</div>
+        <div class="story-frame" data-frame="2">{{img:dana-antrikot-fume-02||(min-width: 1024px) 58vw, 100vw}}</div>
+        <div class="story-frame" data-frame="3">{{img:dana-antrikot-fume-03||(min-width: 1024px) 58vw, 100vw}}</div>
+        <div class="story-frame" data-frame="4">{{img:karabiberli-roastbeef-fume-06||(min-width: 1024px) 58vw, 100vw}}</div>
+        <div class="story-frame" data-frame="5">{{img:karabiberli-roastbeef-fume-03||(min-width: 1024px) 58vw, 100vw}}</div>
+        <div class="story-frame" data-frame="6">{{img:karabiberli-roastbeef-fume-02||(min-width: 1024px) 58vw, 100vw}}</div>
+        <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(8,8,8,0.55)_0%,rgba(8,8,8,0)_30%,rgba(8,8,8,0.35)_55%,rgba(8,8,8,0.95)_100%)] lg:bg-[linear-gradient(90deg,#080808_0%,rgba(8,8,8,0.35)_22%,rgba(8,8,8,0)_45%)]"></div>
+      </div>
+      <img src="/images/hero/smoke-gold.webp" alt="" aria-hidden="true" loading="lazy" class="smoke-layer pointer-events-none absolute inset-0 h-full w-full scale-125 object-cover opacity-0" data-story-smoke>
+
+      <div class="container-site relative z-10 flex h-full flex-col justify-end pb-24 lg:justify-center lg:pb-0">
+        <p class="eyebrow mb-8">{{t:story.eyebrow}}</p>
+        <div class="relative h-[15rem] max-w-xl sm:h-[17rem] lg:h-[20rem]" data-story-captions>
+          <div class="absolute inset-x-0 top-0" data-step="1"><span class="font-display text-sm text-gold">01 / 07</span><h3 class="display h-lg mt-3 text-cream">{{t:story.s1t}}</h3><p class="lead mt-5 max-w-md text-cream/75">{{t:story.s1d}}</p></div>
+          <div class="absolute inset-x-0 top-0" data-step="2"><span class="font-display text-sm text-gold">02 / 07</span><h3 class="display h-lg mt-3 text-cream">{{t:story.s2t}}</h3><p class="lead mt-5 max-w-md text-cream/75">{{t:story.s2d}}</p></div>
+          <div class="absolute inset-x-0 top-0" data-step="3"><span class="font-display text-sm text-gold">03 / 07</span><h3 class="display h-lg mt-3 text-cream">{{t:story.s3t}}</h3><p class="lead mt-5 max-w-md text-cream/75">{{t:story.s3d}}</p></div>
+          <div class="absolute inset-x-0 top-0" data-step="4"><span class="font-display text-sm text-gold">04 / 07</span><h3 class="display h-lg mt-3 text-cream">{{t:story.s4t}}</h3><p class="lead mt-5 max-w-md text-cream/75">{{t:story.s4d}}</p></div>
+          <div class="absolute inset-x-0 top-0" data-step="5"><span class="font-display text-sm text-gold">05 / 07</span><h3 class="display h-lg mt-3 text-cream">{{t:story.s5t}}</h3><p class="lead mt-5 max-w-md text-cream/75">{{t:story.s5d}}</p></div>
+          <div class="absolute inset-x-0 top-0" data-step="6"><span class="font-display text-sm text-gold">06 / 07</span><h3 class="display h-lg mt-3 text-cream">{{t:story.s6t}}</h3><p class="lead mt-5 max-w-md text-cream/75">{{t:story.s6d}}</p></div>
+        </div>
+        <div class="story-rail mt-10 flex max-w-xs gap-1.5" aria-hidden="true">
+          <span class="h-[2px] flex-1 bg-cream/15"></span><span class="h-[2px] flex-1 bg-cream/15"></span><span class="h-[2px] flex-1 bg-cream/15"></span><span class="h-[2px] flex-1 bg-cream/15"></span><span class="h-[2px] flex-1 bg-cream/15"></span><span class="h-[2px] flex-1 bg-cream/15"></span><span class="h-[2px] flex-1 bg-cream/15"></span>
+        </div>
+      </div>
+
+      <!-- Step 7 — final brand statement -->
+      <div class="absolute inset-0 z-20 grid place-items-center bg-coal-900 px-6 text-center opacity-0" data-step="7" data-story-final>
+        <img src="/images/hero/smoke-white.webp" alt="" aria-hidden="true" loading="lazy" class="smoke-layer animate-drift absolute inset-0 h-full w-full object-cover opacity-20">
+        <div class="relative">
+          <span class="font-display text-sm text-gold">07 / 07</span>
+          <img src="/images/logo/suppa-logo-gold.webp" width="1200" height="304" alt="SUPPA CO Double Smoke" loading="lazy" class="mx-auto mt-8 h-auto w-[min(78vw,620px)]" data-story-logo>
+          <p class="display mt-10 text-[clamp(2.2rem,5vw,4.6rem)] text-cream">{{t:story.s7t}}</p>
+          <p class="mt-4 text-[11px] font-semibold uppercase tracking-[0.32em] text-cream/60">{{t:story.s7d}}</p>
+        </div>
+      </div>
+
+      <a href="#why" class="absolute bottom-6 right-5 z-30 inline-flex items-center gap-2 border border-cream/15 bg-coal-900/60 px-4 py-2.5 text-[10px] font-semibold uppercase tracking-wideish text-cream/70 backdrop-blur transition-colors hover:border-gold hover:text-gold sm:right-8 max-sm:right-auto max-sm:left-5">{{t:story.skip}} {{icon:arrow-down}}</a>
+    </div>
+  </section>
+
+  <!-- ════════ 05a ANATOMY — light editorial, annotated product ════════ -->
+  {{render:productAnatomy}}
+
+  <!-- ════════ 07 PRODUCT SPOTLIGHT ════════ -->
+  <section id="spotlight" class="relative bg-bg-2 py-28 lg:py-36" aria-labelledby="spot-title" x-data="spotlight">
+    <div class="container-site">
+      <div class="mb-14 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <div>
+          <p class="eyebrow" data-reveal="up">{{t:spotlight.eyebrow}}</p>
+          <h2 id="spot-title" class="display h-lg mt-8" data-split>{{h:spotlight.titleHtml}}</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="{{t:spotlight.select}}">
+          <template x-for="(p, i) in list" :key="p.id">
+            <button type="button" role="tab" class="chip" :aria-selected="i === current" :id="'spot-tab-' + i" aria-controls="spot-panel" @click="select(i)"
+                    @keydown.arrow-right.prevent="select((i + 1) % list.length); $nextTick(() => document.getElementById('spot-tab-' + current).focus())"
+                    @keydown.arrow-left.prevent="select((i - 1 + list.length) % list.length); $nextTick(() => document.getElementById('spot-tab-' + current).focus())"
+                    :tabindex="i === current ? 0 : -1" x-text="p.name[lang]"></button>
+          </template>
+        </div>
+      </div>
+
+      <div id="spot-panel" role="tabpanel" :aria-labelledby="'spot-tab-' + current" class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12 [&>*]:min-w-0">
+        <!-- angles -->
+        <div class="order-2 lg:order-1 lg:col-span-1">
+          <p class="mb-4 hidden text-[10px] font-semibold uppercase tracking-eyebrow text-ink-2 lg:block">{{t:spotlight.angles}}</p>
+          <div class="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible">
+            <template x-for="(g, j) in product.gallery" :key="product.id + j">
+              <button type="button" @click="angle = j" class="relative aspect-[3/4] w-16 shrink-0 overflow-hidden transition-all duration-500 lg:w-full"
+                      :class="angle === j ? 'opacity-100 ring-1 ring-gold ring-offset-2 ring-offset-bg-2' : 'opacity-50 hover:opacity-90'" :aria-label="g.alt[lang]" :aria-pressed="angle === j">
+                <img :src="g.srcSm" alt="" class="h-full w-full object-cover" loading="lazy" width="440" height="788">
+              </button>
+            </template>
+          </div>
+        </div>
+        <!-- stage -->
+        <div class="order-1 lg:order-2 lg:col-span-6">
+          <button type="button" class="group img-frame relative block aspect-[4/5] w-full cursor-zoom-in" @click="openLightbox()" :aria-label="'{{t:gallery.open}}: ' + (product.gallery[angle] && product.gallery[angle].alt[lang])">
+            <template x-for="(g, j) in product.gallery" :key="product.id + '-s' + j">
+              <img :src="g.src" :alt="g.alt[lang]" class="spot-img absolute inset-0 h-full w-full object-cover"
+                   :class="angle === j ? 'opacity-100 scale-100 [clip-path:inset(0_0_0_0)]' : 'opacity-0 scale-105 [clip-path:inset(0_0_0_18%)]'" loading="lazy" width="768" height="1376">
+            </template>
+            <span class="absolute bottom-4 right-4 grid h-12 w-12 place-items-center rounded-full bg-coal-900/70 text-cream backdrop-blur transition-transform duration-500 group-hover:scale-110">{{icon:arrows-out-simple}}</span>
+            <span class="absolute left-4 top-4 font-display text-cream/80" x-text="String(angle + 1).padStart(2,'0') + ' / ' + String(product.gallery.length).padStart(2,'0')"></span>
+          </button>
+        </div>
+        <!-- info -->
+        <div class="order-3 flex flex-col lg:col-span-5">
+          <p class="font-display text-[clamp(5rem,9vw,8.5rem)] leading-none text-outline-gold" x-text="String(current + 1).padStart(2,'0')" aria-hidden="true"></p>
+          <h3 class="display mt-4 text-[clamp(2.4rem,4vw,3.8rem)]" x-text="product.name[lang]"></h3>
+          <p class="mt-2 text-[11px] font-semibold uppercase tracking-wideish text-gold" x-text="product.subtitle[lang]"></p>
+          <p class="lead mt-6" x-text="product.description[lang]"></p>
+          <template x-if="devNotes && !product.approved"><p class="mt-4"><span class="dev-badge">{{icon:info}} <span x-text="ui.common.devNote"></span></span></p></template>
+          <h4 class="mt-10 text-[10px] font-semibold uppercase tracking-eyebrow text-ink-2">{{t:spotlight.attributes}}</h4>
+          <dl class="mt-3 divide-y divide-ink/10 border-y border-ink/10">
+            <template x-for="a in product.attributes" :key="a.key">
+              <div class="flex justify-between gap-6 py-3 text-sm">
+                <dt class="text-ink-2" x-text="a.label[lang]"></dt>
+                <dd class="text-right" :class="a.value ? 'text-ink' : 'text-ink-2/70 italic'" x-text="a.value ? a.value[lang] : ui.spotlight.pendingValue"></dd>
+              </div>
+            </template>
+          </dl>
+          <div class="mt-10 flex flex-wrap gap-3">
+            <a :href="'{{base}}/products/' + product.slug" class="btn btn-gold">{{t:spotlight.cta}} {{icon:arrow-right}}</a>
+            <a href="#kurumsal" @click="prefill()" class="btn btn-ghost">{{t:spotlight.inquire}}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ 06 GALLERY — masonry + lightbox ════════ -->
+  {{render:homeGallery}}
+
+  <!-- ════════ 05 WHY SUPPA CO — editorial index with image preview ════════ -->
+  <section id="why" class="relative bg-bg-2 py-28 lg:py-40" aria-labelledby="why-title" x-data="whyList" @mousemove="move($event)" @mouseleave="active = null">
+    <div class="container-site">
+      <div class="mb-16 flex flex-col gap-8 lg:mb-24 lg:flex-row lg:items-end lg:justify-between">
+        <div>
+          <p class="eyebrow" data-reveal="up">{{t:why.eyebrow}}</p>
+          <h2 id="why-title" class="display h-lg mt-8" data-split>{{h:why.titleHtml}}</h2>
+        </div>
+        <img src="/images/logo/favicon-48.png" alt="" aria-hidden="true" width="48" height="48" class="hidden h-12 w-12 opacity-80 lg:block" loading="lazy">
+      </div>
+      <ol class="border-t border-ink/15" data-reveal="up">
+        <li class="why-row border-b border-ink/15" @mouseenter="active = 0" @focusin="active = 0" tabindex="0">
+          <div class="grid items-baseline gap-4 py-8 lg:grid-cols-12 lg:gap-8 lg:py-11">
+            <span class="font-display text-lg text-gold lg:col-span-1">01</span>
+            <h3 class="why-title display text-[clamp(2.2rem,4.6vw,4.4rem)] lg:col-span-6">{{t:why.i1t}}</h3>
+            <p class="max-w-md text-ink-2 lg:col-span-5">{{t:why.i1d}}</p>
+          </div>
+        </li>
+        <li class="why-row border-b border-ink/15" @mouseenter="active = 1" @focusin="active = 1" tabindex="0">
+          <div class="grid items-baseline gap-4 py-8 lg:grid-cols-12 lg:gap-8 lg:py-11">
+            <span class="font-display text-lg text-gold lg:col-span-1">02</span>
+            <h3 class="why-title display text-[clamp(2.2rem,4.6vw,4.4rem)] lg:col-span-6">{{t:why.i2t}}</h3>
+            <p class="max-w-md text-ink-2 lg:col-span-5">{{t:why.i2d}}</p>
+          </div>
+        </li>
+        <li class="why-row border-b border-ink/15" @mouseenter="active = 2" @focusin="active = 2" tabindex="0">
+          <div class="grid items-baseline gap-4 py-8 lg:grid-cols-12 lg:gap-8 lg:py-11">
+            <span class="font-display text-lg text-gold lg:col-span-1">03</span>
+            <h3 class="why-title display text-[clamp(2.2rem,4.6vw,4.4rem)] lg:col-span-6">{{t:why.i3t}}</h3>
+            <p class="max-w-md text-ink-2 lg:col-span-5">{{t:why.i3d}}</p>
+          </div>
+        </li>
+        <li class="why-row border-b border-ink/15" @mouseenter="active = 3" @focusin="active = 3" tabindex="0">
+          <div class="grid items-baseline gap-4 py-8 lg:grid-cols-12 lg:gap-8 lg:py-11">
+            <span class="font-display text-lg text-gold lg:col-span-1">04</span>
+            <h3 class="why-title display text-[clamp(2.2rem,4.6vw,4.4rem)] lg:col-span-6">{{t:why.i4t}}</h3>
+            <p class="max-w-md text-ink-2 lg:col-span-5">{{t:why.i4d}}</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+    <!-- cursor-following preview (desktop, pointer devices) -->
+    <div class="why-preview absolute left-0 top-0 z-10 hidden aspect-[3/4] w-[clamp(220px,19vw,300px)] overflow-hidden shadow-2xl shadow-black/40 lg:block"
+         :style="`transform: translate3d(${x}px, ${y}px, 0) rotate(${(x % 7) - 3}deg); opacity: ${active === null ? 0 : 1}`" style="opacity:0" aria-hidden="true">
+      <div class="absolute inset-0 transition-opacity duration-500" :class="active === 0 ? 'opacity-100' : 'opacity-0'">{{img:dana-fume-salam-02|h-full w-full object-cover|300px}}</div>
+      <div class="absolute inset-0 transition-opacity duration-500" :class="active === 1 ? 'opacity-100' : 'opacity-0'">{{img:dana-fume-salam-03|h-full w-full object-cover|300px}}</div>
+      <div class="absolute inset-0 transition-opacity duration-500" :class="active === 2 ? 'opacity-100' : 'opacity-0'">{{img:karabiberli-roastbeef-fume-03|h-full w-full object-cover|300px}}</div>
+      <div class="absolute inset-0 transition-opacity duration-500" :class="active === 3 ? 'opacity-100' : 'opacity-0'">{{img:dana-fume-salam-06|h-full w-full object-cover|300px}}</div>
+    </div>
+  </section>
+
+  <!-- ════════ 08 QUALITY & PRODUCTION ════════ -->
+  <section id="quality" class="theme-wood relative py-28 lg:py-40" aria-labelledby="quality-title">
+    <div class="container-site grid gap-16 lg:grid-cols-12">
+      <div class="lg:col-span-5">
+        <div class="lg:sticky lg:top-32">
+          <p class="eyebrow" data-reveal="up">{{t:production.eyebrow}}</p>
+          <h2 id="quality-title" class="display h-lg mt-8" data-split>{{h:production.titleHtml}}</h2>
+          <p class="lead mt-8 max-w-md" data-reveal="up">{{t:production.intro}}</p>
+          <p class="mt-8 flex max-w-md items-start gap-3 border-l-2 border-brand-red pl-4 text-xs leading-relaxed text-ink-2" data-reveal="up">{{icon:info}} {{t:production.note}}</p>
+        </div>
+      </div>
+      <div class="grid gap-x-8 gap-y-16 sm:grid-cols-2 lg:col-span-7">
+        <article data-reveal="up">
+          <div class="img-frame aspect-[4/5]">{{img:dana-kontrafile-kuru-et-03|h-full w-full object-cover transition-transform duration-[1.4s] ease-out-expo hover:scale-105|(min-width: 1024px) 28vw, 50vw}}</div>
+          <p class="mt-6 font-display text-gold">01</p><h3 class="display mt-1 text-3xl">{{t:production.i1t}}</h3><p class="mt-3 text-sm text-ink-2">{{t:production.i1d}}</p>
+          <span class="dev-badge mt-4" data-dev>{{t:common.devNote}}</span>
+        </article>
+        <article class="sm:mt-24" data-reveal="up">
+          <div class="img-frame grid aspect-[4/5] place-items-center border border-dashed border-ink/20 bg-transparent text-center">
+            <div class="px-8"><span class="text-4xl text-gold">{{icon:package}}</span><p class="mt-4 text-[11px] font-semibold uppercase tracking-wideish text-ink-2">{{t:common.pendingInfo}}</p></div>
+          </div>
+          <p class="mt-6 font-display text-gold">02</p><h3 class="display mt-1 text-3xl">{{t:production.i2t}}</h3><p class="mt-3 text-sm text-ink-2">{{t:production.i2d}}</p>
+          <span class="dev-badge mt-4" data-dev>{{t:common.devNote}}</span>
+        </article>
+        <article data-reveal="up">
+          <div class="img-frame aspect-[4/5]">{{img:dana-antrikot-fume-04|h-full w-full object-cover transition-transform duration-[1.4s] ease-out-expo hover:scale-105|(min-width: 1024px) 28vw, 50vw}}</div>
+          <p class="mt-6 font-display text-gold">03</p><h3 class="display mt-1 text-3xl">{{t:production.i3t}}</h3><p class="mt-3 text-sm text-ink-2">{{t:production.i3d}}</p>
+          <span class="dev-badge mt-4" data-dev>{{t:common.devNote}}</span>
+        </article>
+        <article class="sm:mt-24" data-reveal="up">
+          <div class="img-frame aspect-[4/5]">{{img:karabiberli-roastbeef-fume-04|h-full w-full object-cover transition-transform duration-[1.4s] ease-out-expo hover:scale-105|(min-width: 1024px) 28vw, 50vw}}</div>
+          <p class="mt-6 font-display text-gold">04</p><h3 class="display mt-1 text-3xl">{{t:production.i4t}}</h3><p class="mt-3 text-sm text-ink-2">{{t:production.i4d}}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ 09 HOW TO ENJOY — editorial collage ════════ -->
+  <section id="enjoy" class="theme-paper relative overflow-hidden py-28 lg:py-40" aria-labelledby="enjoy-title">
+    <div class="container-site">
+      <div class="grid gap-8 lg:grid-cols-12 lg:items-end">
+        <div class="lg:col-span-7">
+          <p class="eyebrow" data-reveal="up">{{t:enjoy.eyebrow}}</p>
+          <h2 id="enjoy-title" class="display h-xl mt-8" data-split>{{h:enjoy.titleHtml}}</h2>
+        </div>
+        <p class="lead lg:col-span-4 lg:col-start-9" data-reveal="up">{{t:enjoy.intro}}</p>
+      </div>
+
+      <div class="mt-20 grid grid-cols-2 gap-x-4 gap-y-14 lg:grid-cols-12 lg:gap-x-8">
+        <figure class="col-span-2 lg:col-span-6 lg:row-span-2" data-reveal="up">
+          <div class="img-frame aspect-[4/5] lg:aspect-[5/6]"><div class="absolute inset-[-10%_0]" data-parallax="-10">{{img:dana-fume-salam-05|h-full w-full object-cover|(min-width: 1024px) 46vw, 100vw}}</div></div>
+          <figcaption class="mt-5 flex gap-5"><span class="font-display text-gold">01</span><span><strong class="block font-serif text-3xl font-normal italic">{{t:enjoy.i1t}}</strong><span class="text-sm text-ink-2">{{t:enjoy.i1d}}</span></span></figcaption>
+        </figure>
+        <figure class="col-span-1 lg:col-span-3 lg:mt-28" data-reveal="up">
+          <div class="img-frame aspect-[3/4]">{{img:dana-kontrafile-kuru-et-05|h-full w-full object-cover|(min-width: 1024px) 22vw, 50vw}}</div>
+          <figcaption class="mt-4 flex gap-3"><span class="font-display text-gold">02</span><span><strong class="block font-serif text-2xl font-normal italic">{{t:enjoy.i2t}}</strong><span class="text-sm text-ink-2">{{t:enjoy.i2d}}</span></span></figcaption>
+        </figure>
+        <figure class="col-span-1 lg:col-span-3" data-reveal="up">
+          <div class="img-frame aspect-[3/5]">{{img:dana-kontrafile-kuru-et-04|h-full w-full object-cover|(min-width: 1024px) 22vw, 50vw}}</div>
+          <figcaption class="mt-4 flex gap-3"><span class="font-display text-gold">03</span><span><strong class="block font-serif text-2xl font-normal italic">{{t:enjoy.i3t}}</strong><span class="text-sm text-ink-2">{{t:enjoy.i3d}}</span></span></figcaption>
+        </figure>
+        <figure class="col-span-1 lg:col-span-3 lg:col-start-7" data-reveal="up">
+          <div class="img-frame aspect-[3/4]">{{img:karabiberli-roastbeef-fume-05|h-full w-full object-cover|(min-width: 1024px) 22vw, 50vw}}</div>
+          <figcaption class="mt-4 flex gap-3"><span class="font-display text-gold">04</span><span><strong class="block font-serif text-2xl font-normal italic">{{t:enjoy.i4t}}</strong><span class="text-sm text-ink-2">{{t:enjoy.i4d}}</span></span></figcaption>
+        </figure>
+        <figure class="col-span-1 lg:col-span-3 lg:-mt-20" data-reveal="up">
+          <div class="img-frame aspect-[3/4]">{{img:dana-antrikot-fume-05|h-full w-full object-cover|(min-width: 1024px) 22vw, 50vw}}</div>
+          <figcaption class="mt-4 flex gap-3"><span class="font-display text-gold">05</span><span><strong class="block font-serif text-2xl font-normal italic">{{t:enjoy.i5t}}</strong><span class="text-sm text-ink-2">{{t:enjoy.i5d}}</span></span></figcaption>
+        </figure>
+      </div>
+      <p class="mt-14 text-xs text-ink-2">* {{t:enjoy.note}}</p>
+    </div>
+  </section>
+
+  <!-- ════════ 10 B2B / CORPORATE ════════ -->
+  <section id="kurumsal" class="theme-dark relative overflow-hidden bg-coal-900 text-ink" aria-labelledby="b2b-title">
+    <div class="relative min-h-[88vh] overflow-hidden">
+      <div class="absolute inset-0 lg:left-[38%]" aria-hidden="true">
+        <div class="absolute inset-[-8%_0]" data-parallax="-8">{{img:dana-fume-salam-06|h-full w-full object-cover object-[50%_35%]|(min-width: 1024px) 62vw, 100vw}}</div>
+        <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(8,8,8,0.5)_0%,rgba(8,8,8,0.7)_60%,#080808_100%)] lg:bg-[linear-gradient(90deg,#080808_0%,rgba(8,8,8,0.6)_30%,rgba(8,8,8,0.1)_70%),linear-gradient(180deg,rgba(8,8,8,0)_60%,#080808_100%)]"></div>
+      </div>
+      <div class="container-site relative flex min-h-[88vh] flex-col justify-center py-32">
+        <p class="eyebrow" data-reveal="up">{{t:b2b.eyebrow}}</p>
+        <h2 id="b2b-title" class="display h-xl mt-8 max-w-[14ch] text-cream" data-split>{{h:b2b.titleHtml}}</h2>
+        <p class="lead mt-8 max-w-lg text-cream/80" data-reveal="up">{{t:b2b.sub}}</p>
+        <div class="mt-10 flex flex-wrap gap-3" data-reveal="up">
+          <a href="#inquiry" class="btn btn-gold">{{t:b2b.cta}} {{icon:arrow-down-right}}</a>
+          <a href="#" data-wa-link="business" target="_blank" rel="noopener" class="btn btn-ghost">{{icon:whatsapp-logo}} {{t:b2b.whatsapp}}</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-site relative grid gap-16 pb-28 pt-8 lg:grid-cols-12 lg:pb-40">
+      <div class="lg:col-span-5">
+        <h3 class="text-[11px] font-semibold uppercase tracking-eyebrow text-gold">{{t:b2b.audience}}</h3>
+        <ul class="mt-6 flex flex-wrap gap-2" data-reveal="up">
+          <li class="chip">{{icon:buildings}} {{t:b2b.a1}}</li><li class="chip">{{icon:fork-knife}} {{t:b2b.a2}}</li><li class="chip">{{icon:coffee}} {{t:b2b.a3}}</li>
+          <li class="chip">{{icon:storefront}} {{t:b2b.a4}}</li><li class="chip">{{icon:cooking-pot}} {{t:b2b.a5}}</li><li class="chip">{{icon:truck}} {{t:b2b.a6}}</li><li class="chip">{{icon:briefcase}} {{t:b2b.a7}}</li>
+        </ul>
+        <h3 class="mt-16 text-[11px] font-semibold uppercase tracking-eyebrow text-gold">{{t:b2b.stepsTitle}}</h3>
+        <ol class="mt-6 border-t border-cream/10" data-reveal="up">
+          <li class="flex gap-6 border-b border-cream/10 py-6"><span class="display text-4xl text-gold">1</span><div><p class="font-semibold text-cream">{{t:b2b.st1t}}</p><p class="mt-1 text-sm text-ink-2">{{t:b2b.st1d}}</p></div></li>
+          <li class="flex gap-6 border-b border-cream/10 py-6"><span class="display text-4xl text-gold">2</span><div><p class="font-semibold text-cream">{{t:b2b.st2t}}</p><p class="mt-1 text-sm text-ink-2">{{t:b2b.st2d}}</p></div></li>
+          <li class="flex gap-6 border-b border-cream/10 py-6"><span class="display text-4xl text-gold">3</span><div><p class="font-semibold text-cream">{{t:b2b.st3t}}</p><p class="mt-1 text-sm text-ink-2">{{t:b2b.st3d}}</p></div></li>
+        </ol>
+      </div>
+
+      <div id="inquiry" class="scroll-mt-28 lg:col-span-6 lg:col-start-7">
+        <form x-data="inquiryForm" @submit.prevent="submit()" novalidate class="relative border border-cream/10 bg-coal-800 p-6 sm:p-10" data-reveal="up" aria-labelledby="form-title">
+          <h3 id="form-title" class="display text-3xl text-cream">{{t:b2b.formTitle}}</h3>
+          <div class="mt-8 grid gap-7 sm:grid-cols-2">
+            <label class="field"><span class="field-label">{{t:b2b.fName}} *</span><input class="field-input" name="name" x-model="f.name" autocomplete="name" required :aria-invalid="!!err.name"><template x-if="err.name"><span class="field-error" x-text="err.name"></span></template></label>
+            <label class="field"><span class="field-label">{{t:b2b.fCompany}} *</span><input class="field-input" name="company" x-model="f.company" autocomplete="organization" required :aria-invalid="!!err.company"><template x-if="err.company"><span class="field-error" x-text="err.company"></span></template></label>
+            <label class="field"><span class="field-label">{{t:b2b.fSector}}</span>
+              <select class="field-input" name="sector" x-model="f.sector">
+                <option value="">{{t:b2b.fSectorPick}}</option><option>{{t:b2b.a1}}</option><option>{{t:b2b.a2}}</option><option>{{t:b2b.a3}}</option><option>{{t:b2b.a4}}</option><option>{{t:b2b.a5}}</option><option>{{t:b2b.a6}}</option><option>{{t:b2b.a7}}</option>
+              </select></label>
+            <label class="field"><span class="field-label">{{t:b2b.fPhone}}</span><input class="field-input" type="tel" name="phone" x-model="f.phone" autocomplete="tel"></label>
+            <label class="field sm:col-span-2"><span class="field-label">{{t:b2b.fEmail}} *</span><input class="field-input" type="email" name="email" x-model="f.email" autocomplete="email" required :aria-invalid="!!err.email"><template x-if="err.email"><span class="field-error" x-text="err.email"></span></template></label>
+            <fieldset class="sm:col-span-2"><legend class="field-label">{{t:b2b.fProducts}}</legend>
+              {{render:productOptions}}
+            </fieldset>
+            <label class="field sm:col-span-2"><span class="field-label">{{t:b2b.fMessage}}</span><textarea class="field-input min-h-[110px] resize-y" name="message" x-model="f.message" rows="3"></textarea></label>
+            <label class="flex items-start gap-3 text-xs leading-relaxed text-ink-2 sm:col-span-2">
+              <input type="checkbox" x-model="f.consent" class="mt-0.5 h-4 w-4 shrink-0 rounded-none border-cream/30 bg-transparent text-gold focus:ring-gold" required :aria-invalid="!!err.consent">
+              <span>{{h:b2b.fConsentHtml}}<template x-if="err.consent"><span class="field-error block" x-text="err.consent"></span></template></span>
+            </label>
+          </div>
+          <div class="mt-9 flex flex-wrap items-center gap-5">
+            <button type="submit" class="btn btn-gold" :disabled="sending">{{t:b2b.fSubmit}} {{icon:paper-plane-tilt}}</button>
+            <p class="text-sm" role="status" aria-live="polite" :class="status === 'error' ? 'text-[#ff6b6b]' : 'text-gold-light'" x-text="message"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ 11 CUSTOMER EXPERIENCES ════════ -->
+  {{render:testimonials}}
+
+  <!-- ════════ 12 FAQ ════════ -->
+  <section id="faq" class="theme-paper relative py-28 lg:py-40" aria-labelledby="faq-title" x-data="{ open: 0 }">
+    <div class="container-site grid gap-14 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <p class="eyebrow" data-reveal="up">{{t:faq.eyebrow}}</p>
+        <h2 id="faq-title" class="display h-md mt-8" data-split>{{h:faq.titleHtml}}</h2>
+        <a href="{{base}}/contact" class="btn btn-ghost mt-10" data-reveal="up">{{t:nav.cta}} {{icon:arrow-right}}</a>
+      </div>
+      <div class="border-t border-ink/15 lg:col-span-7 lg:col-start-6" data-reveal="up">
+        <!-- @include faq-items -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ 13 FINAL BRAND MOMENT ════════ -->
+  <section id="final" class="theme-dark relative isolate overflow-hidden bg-coal-900 text-ink" aria-labelledby="final-title" data-final>
+    <div class="relative grid min-h-[100svh] place-items-center py-32">
+      <div class="absolute inset-y-0 left-1/2 w-[min(92vw,560px)] -translate-x-1/2 overflow-hidden" data-final-media aria-hidden="true">
+        {{img:karabiberli-roastbeef-fume-07|h-full w-full object-cover opacity-80|(min-width: 768px) 560px, 92vw}}
+        <div class="absolute inset-0 bg-[linear-gradient(180deg,#080808_0%,rgba(8,8,8,0.2)_30%,rgba(8,8,8,0.2)_70%,#080808_100%)]"></div>
+      </div>
+      <img src="/images/hero/smoke-trail.webp" alt="" aria-hidden="true" loading="lazy" class="smoke-layer animate-drift absolute inset-0 h-full w-full object-cover opacity-25">
+      <div class="container-site relative z-10 text-center">
+        <p class="eyebrow justify-center" data-reveal="up">{{t:final.eyebrow}}</p>
+        <h2 id="final-title" class="display mx-auto mt-8 max-w-[13ch] text-[clamp(3.4rem,10vw,10rem)] text-cream" data-split>{{h:final.titleHtml}}</h2>
+        <div class="mt-12 flex flex-wrap justify-center gap-3" data-reveal="up">
+          <a href="{{base}}/products" class="btn btn-gold">{{t:final.cta1}} {{icon:arrow-right}}</a>
+          <a href="{{base}}/contact" class="btn btn-ghost">{{t:final.cta2}}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- @include footer -->
+<!-- @include overlays -->
+</body>
+</html>

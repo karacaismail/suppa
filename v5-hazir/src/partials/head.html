@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" dir="{{dir}}" data-theme="dark" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{page.title}}</title>
+  <meta name="description" content="{{page.description}}">
+  <meta name="robots" content="{{page.robots}}">
+  <link rel="canonical" href="{{canonical}}">
+  {{hreflang}}
+  <meta name="theme-color" content="#080808">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SUPPA CO Double Smoke">
+  <meta property="og:locale" content="{{locale}}">
+  <meta property="og:title" content="{{page.title}}">
+  <meta property="og:description" content="{{page.description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="{{page.ogImage}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="48x48" href="/images/logo/favicon-48.png">
+  <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/antonio-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    /* Theme + motion flags before first paint (no flash). */
+    (function () {
+      var d = document.documentElement, s = null;
+      try { s = localStorage.getItem('suppa-theme'); } catch (e) {}
+      d.setAttribute('data-theme', s || 'dark' /* brand default: black dominates; light is opt-in */);
+      d.classList.remove('no-js');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        d.classList.add('js-motion');
+        setTimeout(function () { if (!d.classList.contains('motion-ready')) d.classList.remove('js-motion'); }, 4000);
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script>window.SUPPA_UI = {{uiJson}};</script>
+  <script defer src="/assets/js/data.js"></script>
+  <script defer src="/assets/js/app.js"></script>
+  <script defer src="/assets/vendor/alpine.min.js"></script>
+  <script defer src="/assets/vendor/gsap.min.js"></script>
+  <script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="/assets/vendor/lenis.min.js"></script>
+  <script defer src="/assets/js/motion.js"></script>
+  <script defer src="/assets/vendor/flowbite.min.js"></script>

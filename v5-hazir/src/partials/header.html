@@ -1,0 +1,70 @@
+﻿<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-loader focus:bg-gold focus:px-4 focus:py-3 focus:text-coal-900">{{t:nav.skip}}</a>
+
+<header x-data="siteHeader" class="site-header fixed inset-x-0 top-0 z-header"
+        :data-state="state" :data-hidden="hidden" data-state="top">
+  <div class="container-site flex items-center justify-between transition-[height] duration-500 ease-out-expo" :class="state === 'solid' ? 'h-[68px]' : 'h-[84px] lg:h-[96px]'">
+    <a href="{{base}}/" class="logo-swap relative z-10 block shrink-0" aria-label="SUPPA CO Double Smoke — {{t:nav.home}}">
+      <img src="/images/logo/suppa-logo-gold-sm.webp" srcset="/images/logo/suppa-logo-gold-sm.webp 520w, /images/logo/suppa-logo-gold.webp 1200w" sizes="200px"
+           width="520" height="132" alt="SUPPA CO Double Smoke" class="logo-gold h-9 w-auto transition-[height] duration-500 ease-out-expo lg:h-11" :style="state === 'solid' && 'height:2rem'">
+      <img src="/images/logo/suppa-logo-mono-dark-sm.webp" width="520" height="130" alt="SUPPA CO Double Smoke" class="logo-dark h-8 w-auto" loading="lazy">
+    </a>
+
+    <nav aria-label="{{t:nav.primary}}" class="hidden items-center gap-9 lg:flex">
+      <a class="nav-link" data-nav="home" href="{{base}}/">{{t:nav.home}}</a>
+      <a class="nav-link" data-nav="about" href="{{base}}/about">{{t:nav.about}}</a>
+      <a class="nav-link" data-nav="products" href="{{base}}/products">{{t:nav.products}}</a>
+      <a class="nav-link" data-nav="gallery" href="{{base}}/gallery">{{t:nav.gallery}}</a>
+      <a class="nav-link" data-nav="contact" href="{{base}}/contact">{{t:nav.contact}}</a>
+    </nav>
+
+    <div class="flex items-center gap-2 sm:gap-4">
+      <div class="hidden items-center gap-2 text-[11px] font-semibold tracking-wideish sm:flex" aria-label="{{t:nav.lang}}">{{langSwitch}}</div>
+      <button type="button" @click="$store.theme.toggle()" data-tooltip-target="tt-theme" data-tooltip-placement="bottom"
+              class="grid h-10 w-10 place-items-center rounded-full text-ink/80 transition-colors hover:bg-ink/10 hover:text-ink"
+              :aria-label="$store.theme.dark ? '{{t:nav.themeLight}}' : '{{t:nav.themeDark}}'" aria-label="{{t:nav.themeLight}}">
+        <span x-show="$store.theme.dark">{{icon:sun}}</span>
+        <span x-show="!$store.theme.dark" x-cloak>{{icon:moon}}</span>
+      </button>
+      <div id="tt-theme" role="tooltip" class="tooltip invisible absolute z-header inline-block bg-coal-700 px-3 py-2 text-[11px] font-medium text-cream opacity-0 shadow-sm transition-opacity duration-300">
+        <span x-text="$store.theme.dark ? '{{t:nav.themeLight}}' : '{{t:nav.themeDark}}'">{{t:nav.themeLight}}</span>
+      </div>
+      <a href="{{base}}/contact" class="btn btn-gold btn-sm hidden md:inline-flex">{{t:nav.cta}} {{icon:arrow-up-right}}</a>
+      <button type="button" class="relative z-10 grid h-11 w-11 place-items-center lg:hidden" @click="$store.ui.toggleMenu()"
+              :aria-expanded="$store.ui.menu" aria-expanded="false" aria-controls="mobile-menu" :aria-label="$store.ui.menu ? '{{t:nav.close}}' : '{{t:nav.menu}}'" aria-label="{{t:nav.menu}}">
+        <span class="relative block h-3 w-7" aria-hidden="true">
+          <span class="absolute left-0 top-0 h-px w-full bg-ink transition-transform duration-500 ease-out-expo" :class="$store.ui.menu && 'translate-y-1.5 rotate-45'"></span>
+          <span class="absolute bottom-0 right-0 h-px w-2/3 bg-ink transition-all duration-500 ease-out-expo" :class="$store.ui.menu && '!w-full -translate-y-1.5 -rotate-45'"></span>
+        </span>
+      </button>
+    </div>
+  </div>
+  <span class="header-progress pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gold/80" data-header-progress aria-hidden="true"></span>
+</header>
+
+<!-- Mobile menu -->
+<div id="mobile-menu" x-data x-show="$store.ui.menu" x-cloak class="theme-dark fixed inset-0 z-[58] flex flex-col bg-coal-900 lg:hidden"
+     x-transition:enter="transition duration-700 ease-out-expo" x-transition:enter-start="opacity-0 [clip-path:inset(0_0_100%_0)]" x-transition:enter-end="opacity-100 [clip-path:inset(0_0_0_0)]"
+     x-transition:leave="transition duration-500 ease-in-out-quart" x-transition:leave-start="opacity-100 [clip-path:inset(0_0_0_0)]" x-transition:leave-end="opacity-0 [clip-path:inset(0_0_100%_0)]"
+     @keydown.escape.window="$store.ui.closeMenu()" role="dialog" aria-modal="true" aria-label="{{t:nav.menu}}">
+  <img src="/images/hero/smoke-trail.webp" alt="" aria-hidden="true" class="smoke-layer animate-drift absolute inset-0 h-full w-full object-cover opacity-20" loading="lazy">
+  <div class="container-site relative flex flex-1 flex-col justify-center pt-24">
+    <nav aria-label="{{t:nav.primary}}">
+      <ol class="space-y-1">
+        <template x-for="(item, i) in [['home','{{base}}/','{{t:nav.home}}'],['about','{{base}}/about','{{t:nav.about}}'],['products','{{base}}/products','{{t:nav.products}}'],['gallery','{{base}}/gallery','{{t:nav.gallery}}'],['contact','{{base}}/contact','{{t:nav.contact}}']]" :key="item[0]">
+          <li class="overflow-hidden">
+            <a :href="item[1]" @click="$store.ui.closeMenu()" class="group flex items-baseline gap-4 py-1"
+               :style="`transition: transform .9s cubic-bezier(.16,1,.3,1) ${0.12 + i * 0.06}s, opacity .9s ${0.12 + i * 0.06}s`"
+               :class="$store.ui.menu ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'">
+              <span class="w-8 font-sans text-xs font-semibold text-gold" x-text="'0' + (i + 1)"></span>
+              <span class="display text-[clamp(3rem,13vw,5.5rem)] text-cream transition-colors group-hover:text-gold" x-text="item[2]"></span>
+            </a>
+          </li>
+        </template>
+      </ol>
+    </nav>
+  </div>
+  <div class="container-site relative flex flex-wrap items-center justify-between gap-4 border-t border-cream/10 py-6">
+    <div class="flex items-center gap-2 text-xs font-semibold tracking-wideish">{{langSwitch}}</div>
+    <a href="#kurumsal" @click="$store.ui.closeMenu()" class="btn btn-gold btn-sm">{{t:nav.business}} {{icon:arrow-right}}</a>
+  </div>
+</div>
